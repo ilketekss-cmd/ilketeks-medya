@@ -5,7 +5,7 @@
 
 ## İşe başlamadan (salt-okunur)
 1. Bu deponun kendi kuralı: `CLAUDE.md` (varsa).
-2. Filo standart seti: `.claude/rules/*.md` — çalışma sırası ve tahmin kartı `.claude/rules/ideal-calisma.md`.
+2. Filo kural özeti: `.claude/rules/filo-kurallari.md`; tam metin ve çalışma sırası claude-config `.claude/rules/` (`ideal-calisma.md`).
 3. Filo kanonu ve iş panosu: `ilketekss-cmd/claude-config` → `CLAUDE.md` · `AGENTS.md` · `_KOL-ENVANTERI.md`.
 
 ## Danışman ajan sözleşmesi (tam metin: claude-config `AGENTS.md`)
