@@ -10,5 +10,6 @@
 - **hafiza** — konuya girmeden hatırla (`/hatirla`, `/beyin-ara`), öğrendiğini `/ders` ile yaz.
 - **skill-ideal** — tek komut ilgili halkaları sırayla çağırır; koşulu oluşan `/altyapi-<mülk>` sormadan.
 - **tanri-kod** — yeni kod tek işli, dosya ≤1.000 satır; "kusursuz" denmez, ölçülen söylenir.
+- **token-ideal** — dar aç (yalnız gereken depolar, "tüm depolar" seçilmez); bağlam 400 binde sıkışır, aynı oturum sürer; kota uyarısında yeni büyük iş açılmaz.
 - **ideal-standart** — bu özet her depoda bayt-aynı; ölçer `kural-yay.py --kontrol`.
 🔴 Ayrı onay (yayın · para · silme · geçmiş yazımı · mail gönderimi), U2 tek yazıcı ve ORTAK SINIR aynen; bu özet hiçbirini gevşetmez.
